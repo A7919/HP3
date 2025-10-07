@@ -45,7 +45,7 @@ public class Main {
         var boxer2 = 82.7 ;
         System.out.println(boxer2 + " кг " );
         var totalWeigt = boxer1 + boxer2;
-        System.out.println("Общий вес боксеров " +  totalWeigt + " кг ");
+        System.out.println("Общий вес обоих боксеров " +  totalWeigt + " кг ");
         var different = boxer2 - boxer1;
         System.out.println("Разница в весе между вторым и первым боксёром " + different + " кг ");
         //Задача № 7
